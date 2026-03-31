@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expert Classes GZB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Expert Classes GZB</h1>
+  <p>Best Coaching for Maths & Science</p>
+  <a href="https://wa.me/91XXXXXXXXXX" class="btn">Join Now</a>
+</header>
+
+<section class="about">
+  <h2>About Us</h2>
+  <p>We provide quality education for students from class 6 to 12 with experienced teachers.</p>
+</section>
+
+<section class="courses">
+  <h2>Our Courses</h2>
+  <div class="card">Class 6-8 (All Subjects)</div>
+  <div class="card">Class 9-10 (Maths & Science)</div>
+  <div class="card">Class 11-12 (Maths)</div>
+</section>
+
+<section class="gallery">
+  <h2>Gallery</h2>
+  <img src="image/class1.jpg" alt="">
+  <img src="image/class2.jpg" alt="">
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p>📞 9876543210</p>
+  <p>📍 Ghaziabad</p>
+  <a href="https://maps.google.com" class="btn">View Location</a>
+</section>
+
+<footer>
+  <p>© 2026 Expert Classes GZB</p>
+</footer>
+
+</body>
+</html>
